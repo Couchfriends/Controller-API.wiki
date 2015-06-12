@@ -1,4 +1,4 @@
-# Getting started
+![](http://couchfriends.com/assets/wiki/diagram.png)
 
 Download & build the latest version of Couchfriends or use our CDN to include the Couchfriends API in your HTML5 game by adding the following code in the `<head>` of your game.
 
