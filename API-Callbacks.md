@@ -1,4 +1,3 @@
-# Callbacks
 Each data that is received from the server is passed through the `.on('type', function(){});` callback.
 
 ## on.('connect')
