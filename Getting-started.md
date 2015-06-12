@@ -19,7 +19,7 @@ COUCHFRIENDS.connect();
 ## Receiving data
 Each data that is received from the server is passed through the `.on('type', function(){});` callback. This includes connections of new players or movement of players that are already connected. This callback is used when the above `connect();` was successful.
 
-For all available functions see [...].
+For all available functions see [API - Callbacks](https://github.com/Couchfriends/Controller-API/wiki/API---Callbacks).
 
 ```javascript
 COUCHFRIENDS.on('connect', function() {
