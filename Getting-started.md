@@ -19,7 +19,7 @@ COUCHFRIENDS.connect();
 ## Receiving data
 Each data that is received from the server is passed through the `.on('type', function(){});` callback. This includes connections of new players or movement of players that are already connected. This callback is used when the above `connect();` was successful.
 
-For all available functions see [API - Callbacks](https://github.com/Couchfriends/Controller-API/wiki/API---Callbacks).
+For all available functions see [API - Callbacks](https://github.com/Couchfriends/Controller-API/wiki/API-Callbacks).
 
 ```javascript
 COUCHFRIENDS.on('connect', function() {
@@ -30,7 +30,7 @@ COUCHFRIENDS.on('connect', function() {
 ## Sending data
 Sending data can be useful to communicate with your connected players or starting a hosting a new game. All data that is send is done though the `COUCHFRIENDS.send()` function and should always be a JSON object with the following parameters: `topic`, `action`, `data`. This example shows you how to host a new game.
 
-For all available commando's see [...].
+For all available commando's see [API - Sending data](https://github.com/Couchfriends/Controller-API/wiki/API-Sending-data).
 
 ```javascript
 /**
