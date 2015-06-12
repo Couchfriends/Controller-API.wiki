@@ -1,4 +1,3 @@
-# Sending data
 Use the `COUCHFRIENDS.send()` function to send data to your connected players. `send()` always required a json object
 and should at least contain `topic`, `action` and `data`.
 
