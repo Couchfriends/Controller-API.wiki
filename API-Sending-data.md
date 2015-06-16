@@ -6,7 +6,9 @@ and should at least contain `topic`, `action` and `data`.
 var dataJson {
     topic: 'game',
     action: 'host'
-    data: {}
+    data: {
+        sessionKey: 'abc' // Optional. Needed for unlocking achievements
+    }
 }
 ```
 
