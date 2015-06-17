@@ -110,7 +110,7 @@ COUCHFRIENDS.on('playerClickDown', function(data) {
 });
 ```
 
-## on.('playerClickDown')
+## on.('playerClickUp')
 A player is holding down or touching the screen. This event is fired once until the playerClickUp event is fired.
 
 ```javascript
