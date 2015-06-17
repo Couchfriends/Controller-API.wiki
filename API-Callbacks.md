@@ -93,6 +93,40 @@ COUCHFRIENDS.on('playerClick', function(data) {
 });
 ```
 
+## on.('playerClickDown')
+A player is holding down or touching the screen. This event is fired once until the playerClickUp event is fired.
+
+```javascript
+/**
+ * Callback when a player is holding down its finger or mouse button on the screen
+ *
+ * @param {object} data list with the player information
+ * @param {int} data.id The unique identifier of the player
+ * @param {float} data.x Left position clicked in percentage
+ * @param {float} data.y Top position clicked in percentage
+ */
+COUCHFRIENDS.on('playerClickDown', function(data) {
+    //console.log('Player holding down on the screen. Player id: ' + data.id + ' Down position: ' + data.x + ', ' + data.y);
+});
+```
+
+## on.('playerClickDown')
+A player is holding down or touching the screen. This event is fired once until the playerClickUp event is fired.
+
+```javascript
+/**
+ * Callback when a player is removing its finger from the screen. Is only fired once after the playerCLickDown event.
+ *
+ * @param {object} data list with the player information
+ * @param {int} data.id The unique identifier of the player
+ * @param {float} data.x Left position clicked in percentage
+ * @param {float} data.y Top position clicked in percentage
+ */
+COUCHFRIENDS.on('playerClickUp', function(data) {
+    //console.log('Player holding down on the screen. Player id: ' + data.id + ' Up position: ' + data.x + ', ' + data.y);
+});
+```
+
 ## on.('playerIdentify')
 
 ```javascript
