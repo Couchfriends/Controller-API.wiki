@@ -12,6 +12,19 @@ var dataJson {
 }
 ```
 
+## player.identify - Change to color of the player
+When you play games with 2 or more playes people can get confused playing the same-like characters/objects on the big screen. You can identify different players by assigning colors to them.
+```javascript
+var dataJson {
+    topic: 'player',
+    action: 'identify'
+    data: {
+        id: 1234,
+        color: '#ff9900' // Change the color of the player's controller
+    }
+}
+```
+
 ## interface.buttonAdd - Display a button
 
 Add a button on the players controller.
