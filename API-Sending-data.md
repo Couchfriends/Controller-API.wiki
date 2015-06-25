@@ -1,6 +1,9 @@
 Use the `COUCHFRIENDS.send()` function to send data to your connected players. `send()` always required a json object
 and should at least contain `topic`, `action` and `data`.
 
+## Limitations
+The limit of requests you can send to the Websocket server is 60 per minute. Receiving data is currently not limited.
+
 # game.host - Host a new game
 ```javascript
 var dataJson {
