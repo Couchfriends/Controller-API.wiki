@@ -120,6 +120,7 @@ var jsonData = {
         duration: 200
     }
 };
+```
 
 ## game.achievementUnlock - Unlock an achievement
 
@@ -140,3 +141,4 @@ var jsonData = {
         key: 'goal'
     }
 };
+```
