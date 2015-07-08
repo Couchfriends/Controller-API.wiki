@@ -120,3 +120,23 @@ var jsonData = {
         duration: 200
     }
 };
+
+## game.achievementUnlock - Unlock an achievement
+
+```javascript
+/**
+ * Example of letting a phone vibrate.
+ * @param topic {string} 'game'.
+ * @param action {string} 'achievementUnlock'.
+ * @param data {object} list with parameters.
+ * @param data.playerId {int} The id of the player to unlock the achievement to
+ * @param data.key {string} The key of the achievement.
+ */
+var jsonData = {
+    topic: 'game',
+    action: 'achievementUnlock',
+    data: {
+        playerId: 1234,
+        key: 'goal'
+    }
+};
